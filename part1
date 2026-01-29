@@ -1,0 +1,8 @@
+1. 2
+   Because variable a and b are declared with an integer, the fractional part of the result is truncated 
+2. 2
+   % operator returns the remainder 
+3. 3.33333
+4. 6.33333
+5. 2.4
+   The static_cast promotes b to double so the calculation gives the fractional part as well.
